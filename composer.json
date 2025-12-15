@@ -1,0 +1,17 @@
+{
+    "name": "juanchimienti/fit-to-csv",
+    "description": "Fit to CSV jar file",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Juanchimienti\\FitToCsv\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Juan Chimienti"
+        }
+    ],
+    "require": {},
+    "prefer-stable": true
+}
